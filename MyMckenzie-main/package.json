@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "@azure/openai": "^2.0.0",
+    "@pinecone-database/pinecone": "^6.1.2",
+    "express-rate-limit": "^8.2.0",
+    "mammoth": "^1.11.0",
+    "multer": "^2.0.2",
+    "openai": "^6.7.0",
+    "pdf-parse": "^2.4.5",
+    "pdfkit": "^0.17.2"
+  }
+}

@@ -1,0 +1,4 @@
+- [ ] Remove sidebar toggle button from chatbot.html
+- [ ] Update chatbot.css to make sidebar always visible and add padding to container
+- [ ] Remove sidebar toggle logic from chatbot.js
+- [ ] Test the layout changes
